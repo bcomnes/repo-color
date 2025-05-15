@@ -1,0 +1,16 @@
+{
+  "name": "pkg-b",
+  "version": "1.0.0",
+  "description": "Workspace package B",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

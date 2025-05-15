@@ -1,12 +1,14 @@
 {
   "name": "repo-color",
-  "description": "WIP - nothing to see here",
+  "description": "A tool for discovering and visualizing repository structure and dependencies",
   "version": "0.0.0",
   "author": "Bret Comnes <bcomnes@gmail.com> (https://bret.io)",
   "bugs": {
     "url": "https://github.com/bcomnes/repo-color/issues"
   },
-  "dependencies": {},
+  "dependencies": {
+    "ngraph.graph": "^20.0.1"
+  },
   "devDependencies": {
     "@voxpelli/tsconfig": "^15.1.2",
     "@types/node": "^22.1.0",
@@ -22,7 +24,13 @@
     "npm": ">=10"
   },
   "homepage": "https://github.com/bcomnes/repo-color",
-  "keywords": [],
+  "keywords": [
+    "monorepo",
+    "workspace",
+    "graph",
+    "visualization",
+    "discovery"
+  ],
   "license": "MIT",
   "type": "module",
   "module": "index.js",
@@ -38,7 +46,7 @@
     "test": "run-s test:*",
     "test:lint": "eslint .",
     "test:tsc": "tsc",
-    "test:node-test": "c8 node --test --test-reporter spec",
+    "test:node-test": "c8 node --test --test-reporter spec \"**/*.test.{js,ts}\" \"**/*-test.{js,ts}\" \"**/*_test.{js,ts}\"",
     "version": "run-s version:*",
     "version:changelog": "auto-changelog -p --template keepachangelog auto-changelog --breaking-pattern 'BREAKING CHANGE:'",
     "version:git": "git add CHANGELOG.md",
