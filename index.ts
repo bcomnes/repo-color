@@ -9,14 +9,20 @@
 
 import { discoverProjects } from './lib/discovery.ts'
 import { createProjectGraph } from './lib/project-graph.ts'
+import { generateNpmLockfile } from './lib/npm-lockfile.ts'
+import { generatePnpmLockfile } from './lib/pnpm-lockfile.ts'
 import type { ProjectNode, ProjectGraph, DiscoveryOptions } from './lib/types.ts'
+import type { GenerateNpmLockfileOptions, GeneratedNpmLockfile } from './lib/npm-lockfile.ts'
+import type { GeneratePnpmLockfileOptions, GeneratedPnpmLockfile } from './lib/pnpm-lockfile.ts'
 
 /**
  * Main exports for the repo-color library
  */
 export {
   discoverProjects,
-  createProjectGraph
+  createProjectGraph,
+  generateNpmLockfile,
+  generatePnpmLockfile
 }
 
 /**
@@ -25,5 +31,9 @@ export {
 export type {
   ProjectNode,
   ProjectGraph,
-  DiscoveryOptions
+  DiscoveryOptions,
+  GenerateNpmLockfileOptions,
+  GeneratedNpmLockfile,
+  GeneratePnpmLockfileOptions,
+  GeneratedPnpmLockfile
 }
